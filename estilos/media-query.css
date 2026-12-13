@@ -2,7 +2,7 @@
 
 :root{
     --cor01:#49a09d;
-    --cor02:#5f2c82;
+    --cor02:#2c5a82;
 
     --fonte-normal: Arial, Helvetica, sans-serif;
     --fonte-destaque: "Bebas Neue", sans-serif;
@@ -32,6 +32,12 @@
     div#formulario > h1{
         padding-bottom: 10px;
     }
+
+    .formula{
+        text-align: left;
+    }
+
+    
 }
 
 /*Versão para computador*/
@@ -63,7 +69,8 @@
     div#formulario > p{
     font-size: 1.2em;
     padding-top: 10px;
-
-    
 }
+    .formula{
+        text-align: left;
+    }
 }
