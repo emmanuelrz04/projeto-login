@@ -47,6 +47,9 @@ section#login{
     height: 500px;
     border-radius: 20px;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.451);
+
+    transition: width 0.3s, height 0.3s; /*Cria uma pequena animação ao transicionar a tela*/
+    transition-timing-function: ease; /*Da mais suavidade para a transição*/
 }
 
 section#login > div#imagem{
