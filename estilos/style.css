@@ -126,6 +126,10 @@ div.campo > input::placeholder{
     opacity: 1;
 }
 
+div.campo > input:focus-within{
+    background-color: white;
+}
+
 form > input[type=submit]{
     display: block;
     font-size: 1em;
